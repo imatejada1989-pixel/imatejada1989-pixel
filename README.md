@@ -72,3 +72,4 @@ I work where **business operations** and **AI systems** meet. I build and run mu
 
 - Email: [imatejada1989@gmail.com](mailto:imatejada1989@gmail.com)
 - GitHub: [github.com/imatejada1989-pixel](https://github.com/imatejada1989-pixel)
+- LinkedIn: [linkedin.com/in/ymairis-tejada-b668b729b](https://www.linkedin.com/in/ymairis-tejada-b668b729b)
