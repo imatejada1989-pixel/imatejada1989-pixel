@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ymairis Tejada 👋</h1>
 
-<p align="center"><b>AI Operations & Workflow Automation</b> · Owner of AI2 Marketing · Sugar Hill, GA</p>
+<p align="center"><b>AI Operations & Workflow Automation</b> · Founder of AI2 Marketing · Sugar Hill, GA</p>
 
 <p align="center">
   <a href="mailto:imatejada1989@gmail.com"><img src="https://img.shields.io/badge/Email-imatejada1989%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
@@ -11,7 +11,7 @@ I work where **business operations** and **AI systems** meet. I build and run mu
 
 ## 💼 What I do
 
-- 🚀 **Owner, AI2 Marketing (2026–present):** build and operate multi-agent AI workflows that produce social content, video ads, and marketing assets for small business clients. I QA AI outputs through approval gates before publishing, and sell AI marketing products such as **Prompt Vault**, a prompt library.
+- 🚀 **Founder, AI2 Marketing (2026–present):** build and operate multi-agent AI workflows that produce social content, video ads, and marketing assets for small business clients. I QA AI outputs through approval gates before publishing, and sell AI marketing products such as **Prompt Vault**, a prompt library.
 - 📋 **Operations & QA (2017–present):** Underwriting Service Assistant at State Farm, QA Analyst at AT&T (specs, SOPs, compliance checkpoints, data analysis), Claims Adjuster at State Farm, and Insurance Coordinator at Northside Hospital (HIPAA).
 - 🤝 **Bridge between teams:** translate business needs into documented, measurable workflows that technical and non-technical teams can both follow.
 
