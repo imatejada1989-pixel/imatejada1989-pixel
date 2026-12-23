@@ -39,7 +39,8 @@ I build and run multi-agent AI workflows for small businesses, backed by 8+ year
 | [AI Content Approval Gate](https://github.com/imatejada1989-pixel/ai-content-approval-gate) | QA checks and a human approval gate for AI-generated marketing content (Python) |
 | [Prompt Library Sample](https://github.com/imatejada1989-pixel/prompt-library-sample) | Structured prompt library with QA checks and a command-line browser (Python, JSON) |
 | [AWS Lambda QA Automation](https://github.com/imatejada1989-pixel/aws-lambda-qa-automation) | Serverless QA checklist for AI content drafts (AWS Lambda, Python) |
-| [Phone Use &amp; GPA Dashboard](https://github.com/imatejada1989-pixel/phone-use-gpa-dashboard) | Interactive HTML data dashboard |
+| [Phone Use &amp; GPA Dashboard](https://github.com/imatejada1989-pixel/phone-use-gpa-dashboard) · [Live demo](https://imatejada1989-pixel.github.io/phone-use-gpa-dashboard/) | Interactive HTML data dashboard (uses sample data) |
+| [AI Security Certification Roadmap](https://github.com/imatejada1989-pixel/ai-security-cert-roadmap) · [Live demo](https://imatejada1989-pixel.github.io/ai-security-cert-roadmap/) | Python command-line tracker and study-plan generator for 21 AI security certifications (demo uses sample data) |
 
 ### Education
 
