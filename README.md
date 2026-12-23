@@ -1,36 +1,46 @@
-# Ymairis Tejada
+<h1 align="center">Ymairis Tejada</h1>
 
-AI Operations and Workflow Automation. Founder of AI2 Marketing. Sugar Hill, GA.
+<p align="center"><b>AI Operations &amp; Workflow Automation</b><br>Founder, AI2 Marketing &nbsp;|&nbsp; Sugar Hill, GA</p>
 
-I build and run multi-agent AI workflows for small businesses. Before that, I spent 8+ years in operations, quality assurance, SOPs, and compliance across insurance, healthcare, and telecom. I check AI output against clear rules and get a human sign-off before anything goes live.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ymairis-tejada-b668b729b">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="mailto:imatejada1989@gmail.com">imatejada1989@gmail.com</a>
+</p>
 
-## Experience
+---
 
-- **Founder, AI2 Marketing (2026 to present):** multi-agent AI workflows for social content, video ads, and marketing assets for small business clients. Every output goes through an approval gate before publishing. I also sell Prompt Vault, a prompt library.
-- **Operations and QA (2017 to present):** Underwriting Service Assistant at State Farm; QA Analyst at AT&T (specs, SOPs, compliance checkpoints, data analysis); Claims Adjuster at State Farm; Insurance Coordinator at Northside Hospital (HIPAA).
-- **Business to technical:** I turn business needs into documented, measurable workflows that both technical and non-technical teams can follow.
+### About
 
-## Skills and tools
+I build and run multi-agent AI workflows for small businesses, backed by 8+ years in operations, quality assurance, SOPs, and compliance across insurance, healthcare, and telecom. My focus is reliable AI output: clear processes, QA checks, and human approval before anything goes live.
 
-- **AI and automation:** Claude, ChatGPT, Gemini, Grok, multi-agent workflows, prompt engineering, AI output QA and approval gates
-- **AI content and marketing:** HeyGen, ElevenLabs, Higgsfield, Canva, Lovable, HighLevel, Shopify
-- **AWS:** EC2, Lambda, S3, RDS, DynamoDB, Elastic Beanstalk, Route 53, CloudFront
-- **Code and quality:** HTML, CSS, data structures, QA auditing, SOP design, compliance checkpoints
+### Experience
 
-## Projects
+| Role | Organization | Dates |
+| --- | --- | --- |
+| Founder | AI2 Marketing | May 2026 – Present |
+| Underwriting Service Assistant, PL Auto Operations | State Farm | Jan 2024 – Present |
+| Claims Adjuster | State Farm | Apr 2023 – Dec 2023 |
+| Quality Assurance Analyst | AT&amp;T | Jan 2022 – Apr 2024 |
+| Insurance Coordinator | Northside Hospital | Jan 2017 – Jan 2022 |
 
-| Project | What it is |
+### Skills
+
+| Area | Tools and skills |
 | --- | --- |
-| [Phone Use & GPA Dashboard](https://github.com/imatejada1989-pixel/phone-use-gpa-dashboard) | Interactive HTML data dashboard |
+| AI &amp; Automation | Claude, ChatGPT, Gemini, Grok, multi-agent workflows, prompt engineering, AI output QA and approval gates |
+| AI Content &amp; Marketing | HeyGen, ElevenLabs, Higgsfield, Canva, Lovable, HighLevel, Shopify |
+| Cloud (AWS) | EC2, Lambda, S3, RDS, DynamoDB, Elastic Beanstalk, Route 53, CloudFront |
+| Code &amp; Quality | Python, HTML, CSS, data structures, QA auditing, SOP design, compliance checkpoints |
+
+### Projects
+
+| Project | Description |
+| --- | --- |
 | [AI Content Approval Gate](https://github.com/imatejada1989-pixel/ai-content-approval-gate) | QA checks and a human approval gate for AI-generated marketing content (Python) |
 | [Prompt Library Sample](https://github.com/imatejada1989-pixel/prompt-library-sample) | Structured prompt library with QA checks and a command-line browser (Python, JSON) |
 | [AWS Lambda QA Automation](https://github.com/imatejada1989-pixel/aws-lambda-qa-automation) | Serverless QA checklist for AI content drafts (AWS Lambda, Python) |
+| [Phone Use &amp; GPA Dashboard](https://github.com/imatejada1989-pixel/phone-use-gpa-dashboard) | Interactive HTML data dashboard |
 
-## Education
+### Education
 
-- AAS, Computer Programming, Gwinnett Technical College (in progress)
-
-## Contact
-
-- Email: [imatejada1989@gmail.com](mailto:imatejada1989@gmail.com)
-- LinkedIn: [linkedin.com/in/ymairis-tejada-b668b729b](https://www.linkedin.com/in/ymairis-tejada-b668b729b)
+**Gwinnett Technical College**: AAS, Computer Programming (in progress)
