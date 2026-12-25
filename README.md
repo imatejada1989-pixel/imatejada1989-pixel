@@ -42,6 +42,7 @@ I build and run multi-agent AI workflows for small businesses, backed by 8+ year
 | [Phone Use &amp; GPA Dashboard](https://github.com/imatejada1989-pixel/phone-use-gpa-dashboard) · [Live demo](https://imatejada1989-pixel.github.io/phone-use-gpa-dashboard/) | Interactive HTML data dashboard (uses sample data) |
 | [AI Security Certification Roadmap](https://github.com/imatejada1989-pixel/ai-security-cert-roadmap) · [Live demo](https://imatejada1989-pixel.github.io/ai-security-cert-roadmap/) | Python command-line tracker and study-plan generator for 21 AI security certifications (demo uses sample data) |
 | [Comment and DM Reply Router](https://github.com/imatejada1989-pixel/comment-dm-reply-router) · [Live demo](https://imatejada1989-pixel.github.io/comment-dm-reply-router/) | Offline Python router that sorts social media comments and DMs, checks replies for safety, and picks a reply or hands off to a person (demo uses sample data) |
+| [Trend Caption Suggester](https://github.com/imatejada1989-pixel/trend-caption-suggester) · [Live demo](https://imatejada1989-pixel.github.io/trend-caption-suggester/) | Offline Python tool that ranks saved trend results and drafts per-channel caption, title and series suggestions, checked by caption rules and held for human review (demo uses sample data) |
 
 ### Education
 
